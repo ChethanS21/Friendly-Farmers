@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Prata&display=swap');
+@import "tailwindcss";
+
+*{
+    font-family: Outfit;
+
+}
+
+
+select,input,textarea{
+    border: 1px solid #090909;
+    outline-color: #8ac68f;
+    border-radius: 4px;
+}
+
+.active{
+    background-color: #f1f1ea;
+    border-color: #1e1d1d;
+}
